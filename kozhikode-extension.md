@@ -2,10 +2,11 @@
 
 Research only, 29 November 2026. Nothing in the repository was changed.
 
-Parts 1–2 cover the extension north to Kozhikode. Part 3 adds the line from Shoranur through the Palakkad Gap to Coimbatore, Part 4 the inland Ernakulam–Kottayam–Kayamkulam line, and Part 5 the combined decisions and order of work.
+Parts 1–2 cover the extension north to Kozhikode. Part 3 adds the line from Shoranur through the Palakkad Gap to Coimbatore, Part 4 the inland Ernakulam–Kottayam–Kayamkulam line, and Part 5 the combined decisions and order of work. Station layouts (platforms, tracks, loops, sidings, sheds) and the exact km of every junction and divergence are in the companion file `station-layouts.md` in this folder.
 
 ## Summary
 
+- **Station layouts and junction km** are in `station-layouts.md`, next to this file.
 - **The real line.** Ernakulam Junction (ERS) to Kozhikode Main (CLT) is **193.3 km** by India Rail Info's timetables: ERS to Shoranur Junction (SRR) is 107.1 km and SRR to CLT is 86.2 km. The official 2024 Thiruvananthapuram division map puts ERS at **106.85 km** from Shoranur. Ernakulam to Shoranur has been double line since 1986 and electrified since 1996. Shoranur to Kozhikode is double and electrified. India Rail Info lists every station on the stretch as "Double Electric-Line". No source mentions a tunnel.
 - **Stations.** There are **34 new passenger stations** from Ernakulam Town to Kozhikode Main: 20 between ERS and SRR, then SRR, then 12 between SRR and CLT, then CLT. That would take the game from 56 mapped stations to about 90. Two halts on the Shoranur side, **Kodumunda** and **Perassannur**, have closed: they show 0 halting trains on India Rail Info, and a May 2025 report lists them as closed. "Cochin Airport" (CIAT) is listed between Chovvara and Angamali, but it has no platforms and no trains. There are also two cabins with codes: Ernakulam C Cabin (ERSC) and Shoranur B Cabin (SRRB).
 - **Shoranur is the hard part.** Four lines meet there: Thrissur from the south, Palakkad from the east, Mangaluru from the north-west and Nilambur from the north. The evidence says a train from Thrissur to Kozhikode runs straight through the station and does not reverse (see the Shoranur section below). Thrissur–Palakkad trains bypass the station on a chord at **Shoranur 'B' Cabin**, 1.23 km before SRR on the Thrissur line. Punkunnam (PNQ), just north of Thrissur, is listed as the junction for the Guruvayur branch. Edappally is where the Vallarpadam container line leaves.
